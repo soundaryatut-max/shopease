@@ -108,7 +108,6 @@ const products = [
 ];
  
 export default products;
- 
 Cart Data
 const cart = [
   {
